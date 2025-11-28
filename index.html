@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoValor Premium | Compramos tu coche</title>
+
+<!-- Fuente elegante -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+    color: #222;
+}
+
+a { text-decoration: none; color: inherit; }
+
+header {
+    background: #0a0a0a;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #caa04a;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 24px;
+    color: #fff;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.logo svg { width: 50px; height: 50px; }
+
+.brand-text { font-size: 18px; font-weight: 300; text-transform: uppercase; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.hero {
+    background: url("https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg") center/cover;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 44px;
+    font-weight: 700;
+    text-shadow: 0 0 18px rgba(0,0,0,0.7);
+    border-bottom: 4px solid #caa04a;
+    text-align: center;
+}
+
+.section {
+    width: 82%;
+    margin: 50px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.section h2 { text-align: center; font-size: 32px; font-weight: 700; }
+.line { width: 80px; height: 4px; background: #caa04a; margin: 15px auto 30px; border-radius: 2px; }
+.section p { font-size: 18px; color: #444; text-align: center; line-height: 1.7; }
+
+.benefits, .special-section { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-top: 40px; }
+
+.benefit-box, .special-box {
+    background: #fafafa;
+    padding: 20px;
+    border-radius: 6px;
+    text-align: center;
+    border-left: 4px solid #caa04a;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.benefit-box h3, .special-box h3 { font-size: 20px; margin-bottom: 10px; color: #111; }
+.benefit-box p, .special-box p { font-size: 16px; color: #555; }
+
+form { margin-top: 30px; text-align: center; }
+form input, form textarea {
+    width: 90%;
+    padding: 14px;
+    margin: 12px 0;
+    font-size: 16px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+}
+
+button {
+    background: #caa04a;
+    color: white;
+    padding: 14px 26px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+button:hover { background: #a8843c; }
+
+footer {
+    background: #0a0a0a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    border-top: 3px solid #caa04a;
+    font-size: 15px;
+}
+
+.contact-icons { display: flex; justify-content: center; gap: 20px; margin-top: 20px; font-size: 18px; }
+
+.contact-icons a { display: flex; align-items: center; gap: 6px; color: #444; transition: 0.3s; }
+
+.contact-icons a:hover { color: #caa04a; }
+
+.whatsapp-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    z-index: 100;
+    transition: 0.3s;
+}
+
+.whatsapp-btn:hover { background: #1ebe57; }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <svg viewBox="0 0 100 100" fill="none">
+            <circle cx="50" cy="50" r="48" stroke="#caa04a" stroke-width="4"/>
+            <path d="M25 60 L40 40 L55 55 L70 35 L82 55" stroke="#caa04a" stroke-width="4" fill="none"/>
+            <text x="50" y="72" text-anchor="middle" fill="#caa04a" font-size="16" font-family="Poppins" font-weight="700">AVP</text>
+        </svg>
+        AutoValor Premium
+    </div>
+    <div class="brand-text">Compramos tu coche</div>
+</header>
+
+<div class="hero">Compra inmediata • Pago seguro • Máxima valoración</div>
+
+<section class="section">
+    <h2>Compramos tu coche</h2>
+    <div class="line"></div>
+    <p>En <strong>AutoValor Premium</strong> ofrecemos un servicio profesional, transparente y rápido para valorar y comprar tu coche. Pagamos al instante y nos encargamos de todos los trámites.</p>
+
+    <div class="benefits">
+        <div class="benefit-box">
+            <h3>💰 Mejor precio garantizado</h3>
+            <p>Valoración justa y profesional según mercado actual.</p>
+        </div>
+        <div class="benefit-box">
+            <h3>⚡ Pago inmediato</h3>
+            <p>Transferencia instantánea o pago en mano.</p>
+        </div>
+        <div class="benefit-box">
+            <h3>📑 Trámites incluidos</h3>
+            <p>Nos encargamos de documentación, contrato y gestión.</p>
+        </div>
+        <div class="benefit-box">
+            <h3>🚗 Cualquier coche</h3>
+            <p>Aceptamos coches antiguos, económicos o alta gama.</p>
+        </div>
+    </div>
+
+    <h2 style="margin-top: 40px;">Coches económicos y antiguos</h2>
+    <div class="line"></div>
+    <p>Si tu coche tiene más de 10 años o buscas vender un modelo económico, en AutoValor Premium te ofrecemos la mejor valoración y un proceso rápido y seguro.</p>
+
+    <div class="special-section">
+        <div class="special-box">
+            <h3>Antigüedad</h3>
+            <p>Aceptamos coches con más de 10 años en perfectas condiciones para valoración inmediata.</p>
+        </div>
+        <div class="special-box">
+            <h3>Económicos</h3>
+            <p>Compramos coches económicos con la misma seriedad y pago rápido.</p>
+        </div>
+    </div>
+
+    <h2 style="margin-top: 40px;">Solicita una tasación</h2>
+    <div class="line"></div>
+
+    <form>
+        <input type="text" placeholder="Nombre completo" required>
+        <input type="text" placeholder="Marca y modelo del coche" required>
+        <input type="text" placeholder="Año del vehículo" required>
+        <input type="text" placeholder="Kilometraje" required>
+        <input type="text" placeholder="Teléfono de contacto" required>
+        <textarea rows="5" placeholder="Comentarios adicionales"></textarea>
+        <button>Enviar solicitud</button>
+    </form>
+</section>
+
+<section class="section" id="mapa">
+    <h2>Ubicación</h2>
+    <div class="line"></div>
+    <p>Estamos en Alicante. Puedes acudir directamente o solicitar una cita previa.</p>
+
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d99793.3874123431!2d-0.5562449743268125!3d38.357954402835804!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd62376d8f84a3f7%3A0x6e7be48195f0f12c!2sAlicante!5e0!3m2!1ses!2ses!4v1700000000000!5m2!1ses!2ses" width="100%" height="350" style="border:0; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.2);" allowfullscreen="" loading="lazy"></iframe>
+
+    <div class="contact-icons">
+        <a href="#"><span>📞</span> Teléfono</a>
+        <a href="#"><span>✉️</span> Email</a>
+        <a href="#"><span>📍</span> Alicante</a>
+    </div>
+</section>
+
+<a href="https://wa.me/tu-numero" target="_blank" class="whatsapp-btn">💬</a>
+
+<footer>
+    © 2025 AutoValor Premium – Compramos tu coche · Profesionalidad y confianza garantizadas
+</footer>
+
+</body>
+</html>
